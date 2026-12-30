@@ -6,40 +6,60 @@
 <title>用歌學英文講義</title>
 <meta name="description" content="《用歌學英文》日常生活英文系列的免費講義：重點句、單字表、完整歌詞與情境小測驗。">
 <style>
-:root{--bg:#fdf8f0;--card:#ffffff;--ink:#222831;--sub:#5a6472;--navy:#1f3a5f;--accent:#e8833a;--accent-ink:#ffffff;--line:#ecd9bf;--hero:#1f3a5f;--hero-ink:#ffffff}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141a22;--card:#1d2631;--ink:#e8ecf2;--sub:#a3aebd;--navy:#9cc0ef;--accent:#f0944f;--accent-ink:#1a1208;--line:#33404f;--hero:#22385a;--hero-ink:#ffffff}}
-:root[data-theme="dark"]{--bg:#141a22;--card:#1d2631;--ink:#e8ecf2;--sub:#a3aebd;--navy:#9cc0ef;--accent:#f0944f;--accent-ink:#1a1208;--line:#33404f;--hero:#22385a;--hero-ink:#ffffff}
+:root{--bg:#fff7ea;--card:#fffcf5;--ink:#28181e;--sub:#65505a;--teal:#1f6a80;--ep:#b83c1b;--yellow:#ffdd40;--on-yellow:#28181e;--edge:#28181e;--soft:#f3c9a5;--shadow:#f6b48d;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1a2a;--card:#2a2538;--ink:#fdf3e4;--sub:#cdbdc2;--teal:#8fd0e0;--ep:#ffa27f;--edge:#0f0b14;--soft:#584a5c;--shadow:#120e1a}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header.hero{background:var(--hero);color:var(--hero-ink);padding:36px 0 30px;border-bottom:4px solid var(--accent)}
-header.hero h1{margin:0 0 6px;font-size:1.7rem;line-height:1.3}
-header.hero p{margin:0;opacity:.88}
-main{padding:24px 0 8px}
-.grid{display:grid;gap:14px;grid-template-columns:1fr}
-@media (min-width:600px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:16px 16px 18px}
-.ep{color:var(--accent);font-weight:700;font-size:.9rem}
-.card h2{margin:2px 0 4px;color:var(--navy);font-size:1.35rem}
-.song{margin:0 0 14px;color:var(--sub);font-size:.95rem}
-.song .en{font-weight:700;color:var(--ink);display:block}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;padding:9px 16px;border-radius:8px}
-.btn:hover,.btn:focus{filter:brightness(1.08);outline:2px solid var(--navy);outline-offset:2px}
-.note{color:var(--sub);font-size:.92rem;margin:22px 0 0}
-footer{margin-top:28px;padding:20px 0 34px;border-top:1px solid var(--line);color:var(--sub);font-size:.88rem;text-align:center}
-footer p{margin:4px 0}
-h2.series{margin:30px 0 4px;color:var(--navy);font-size:1.3rem;border-top:1px solid var(--line);padding-top:22px}
-.btn2{display:inline-block;color:var(--navy);text-decoration:none;font-weight:700;padding:7px 14px;border-radius:8px;border:2px solid var(--navy);margin-left:4px}
-.btn2:hover,.btn2:focus{background:var(--navy);color:var(--bg)}
-header.hero p.chan{margin-top:12px;opacity:1}
-header.hero p.chan a{color:var(--hero-ink);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header.hero{position:relative}
+header.hero img{display:block;width:100%;height:clamp(230px,62vw,330px);object-fit:cover;object-position:50% 60%}
+header.hero h1{margin:16px 0 4px;font-size:clamp(1.9rem,8vw,2.4rem);line-height:1.25;font-weight:900;letter-spacing:.02em;color:var(--ink)}
+header.hero h1 b{color:var(--ep)}
+header.hero p{margin:0;color:var(--sub)}
+header.hero p.chan{margin-top:10px}
+header.hero p.chan a{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 header.hero p.chan a:hover,header.hero p.chan a:focus{text-decoration-thickness:2px}
-footer a{color:var(--navy);font-weight:700}
+@media (min-width:760px){
+header.hero img{height:clamp(330px,34vw,520px);object-position:50% 72%}
+header.hero h1{position:absolute;margin:0;left:max(24px,calc(50% - 540px));top:clamp(120px,14vw,225px);font-size:clamp(2.9rem,5vw,4.4rem);color:#fffcf5;-webkit-text-stroke:.17em #28181e;paint-order:stroke fill}
+header.hero h1 b{color:#ffdd40}
+header.hero p:first-of-type{margin-top:22px}
+}
+main{padding:22px 0 8px}
+main.wrap{padding-left:16px;padding-right:16px}
+.grid{display:grid;gap:20px;grid-template-columns:1fr;margin-top:14px}
+@media (min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:flex;flex-direction:column;align-items:flex-start;background:var(--card);border:2px solid var(--edge);border-radius:18px 14px 20px 12px/13px 20px 12px 19px;box-shadow:4px 5px 0 var(--shadow);padding:15px 18px 18px}
+.card:nth-child(even){border-radius:13px 20px 12px 18px/19px 12px 20px 14px}
+.ep{color:var(--ep);font-weight:700;font-size:.9rem}
+.card h2{margin:2px 0 4px;color:var(--ink);font-size:1.32rem;line-height:1.4}
+.song{margin:0 0 14px;color:var(--sub);font-size:.95rem}
+.song .en{font-weight:700;color:var(--teal);display:block}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn,.btn2{display:inline-block;text-decoration:none;font-weight:700;padding:7px 15px;border-radius:12px 9px 13px 8px/9px 13px 8px 12px;border:2px solid var(--edge)}
+.btn{background:var(--yellow);color:var(--on-yellow)}
+.btn2{background:transparent;color:var(--teal);border-color:var(--teal)}
+.btn:hover{background:#ffe978}
+.btn2:hover{background:var(--teal);color:var(--card)}
+a:focus-visible{outline:3px solid var(--ep);outline-offset:3px;border-radius:6px}
+.note{color:var(--sub);font-size:.92rem;margin:22px 0 0}
+h2.series{margin:42px 0 0;font-size:1.4rem;line-height:1.45;color:var(--ink);padding-bottom:13px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='10' fill='none' stroke='%23ee623c' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M3 6c22-5 40 3 62 0s38-4 58-1 34 2 54-1'/%3E%3C/svg%3E") left bottom/180px 10px no-repeat}
+h2.series+.note{margin-top:10px}
+footer{margin-top:34px;padding:20px 0 34px;border-top:2px solid var(--soft);color:var(--sub);font-size:.88rem;text-align:center}
+footer p{margin:4px 0}
+footer a{color:var(--teal);font-weight:700}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap">
-  <h1>用歌學英文講義</h1>
+<header class="hero">
+  <picture>
+    <source media="(prefers-color-scheme:dark) and (max-width:759px)" srcset="img/hero-night-s.jpg">
+    <source media="(prefers-color-scheme:dark)" srcset="img/hero-night.jpg">
+    <source media="(max-width:759px)" srcset="img/hero-s.jpg">
+    <img src="img/hero.jpg" width="1920" height="810" alt="小安彈著吉他，和 Ben 坐在河邊看夕陽">
+  </picture>
+  <div class="wrap">
+  <h1>用<b>歌</b>學英文講義</h1>
   <p>日常生活英文（12 集）、場景篇英文（12 集）、新聞篇英文（持續更新）：每一集都有重點句、單字表、完整歌詞（英文＋中文翻譯）與情境小測驗，可下載列印。</p>
   <p class="chan"><a href="https://www.youtube.com/@AnneAndBenEnglish" target="_blank" rel="noopener">▶ 想看完整教學影片？到 YouTube 頻道「小安與 Ben 的英文歌教室」</a></p>
 </div></header>
@@ -49,73 +69,73 @@ footer a{color:var(--navy);font-weight:700}
       <div class="ep">第 1 集</div>
       <h2>點飲料</h2>
       <p class="song"><span class="en">One Bubble Tea, Please</span><span class="zh">（請給我一杯珍珠奶茶）</span></p>
-      <a class="btn" href="pdf/ep1.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/EgYew9ZcRpk" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep1.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/EgYew9ZcRpk" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 2 集</div>
       <h2>問路</h2>
       <p class="song"><span class="en">Where Is the Station?</span><span class="zh">（車站在哪裡？）</span></p>
-      <a class="btn" href="pdf/ep2.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/1y3FPIw6pSI" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep2.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/1y3FPIw6pSI" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 3 集</div>
       <h2>自我介紹</h2>
       <p class="song"><span class="en">Nice to Meet You</span><span class="zh">（很高興認識你）</span></p>
-      <a class="btn" href="pdf/ep3.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/dbAFBJr0Ymw" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep3.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/dbAFBJr0Ymw" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 4 集</div>
       <h2>日常作息</h2>
       <p class="song"><span class="en">My Day Starts at Seven</span><span class="zh">（我的一天從七點開始）</span></p>
-      <a class="btn" href="pdf/ep4.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/1rbjVSpbRFA" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep4.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/1rbjVSpbRFA" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 5 集</div>
       <h2>買東西</h2>
       <p class="song"><span class="en">How Much Is This</span><span class="zh">（這個多少錢）</span></p>
-      <a class="btn" href="pdf/ep5.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/0geeZsS9kJA" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep5.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/0geeZsS9kJA" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 6 集</div>
       <h2>餐廳用餐</h2>
       <p class="song"><span class="en">A Table for Two</span><span class="zh">（兩位用餐）</span></p>
-      <a class="btn" href="pdf/ep6.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/mzezwGcIb7Y" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep6.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/mzezwGcIb7Y" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 7 集</div>
       <h2>問時間、約時間</h2>
       <p class="song"><span class="en">What Time Is It</span><span class="zh">（現在幾點）</span></p>
-      <a class="btn" href="pdf/ep7.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/pyjtS7f_tTw" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep7.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/pyjtS7f_tTw" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 8 集</div>
       <h2>搭大眾運輸</h2>
       <p class="song"><span class="en">One Ticket, Please</span><span class="zh">（請給我一張票）</span></p>
-      <a class="btn" href="pdf/ep8.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/-7jPbUxdaOA" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep8.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/-7jPbUxdaOA" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 9 集</div>
       <h2>超市買菜</h2>
       <p class="song"><span class="en">Where Can I Find Milk</span><span class="zh">（哪裡可以找到牛奶）</span></p>
-      <a class="btn" href="pdf/ep9.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/r74C68o43_Y" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep9.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/r74C68o43_Y" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 10 集</div>
       <h2>天氣與閒聊</h2>
       <p class="song"><span class="en">What's the Weather Like</span><span class="zh">（天氣如何）</span></p>
-      <a class="btn" href="pdf/ep10.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/Wnvdf50ftNk" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep10.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/Wnvdf50ftNk" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 11 集</div>
       <h2>看醫生、藥局</h2>
       <p class="song"><span class="en">I Have a Headache</span><span class="zh">（我頭痛）</span></p>
-      <a class="btn" href="pdf/ep11.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/_9h6iQiQiL0" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep11.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/_9h6iQiQiL0" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">第 12 集</div>
       <h2>家人、朋友、週末興趣</h2>
       <p class="song"><span class="en">This Is My Sister</span><span class="zh">（這是我姊姊）</span></p>
-      <a class="btn" href="pdf/ep12.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/IA501Ebq5b8" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/ep12.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/IA501Ebq5b8" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
   </div>
   <p class="note">每份 PDF 為 A4，可直接列印。日常生活英文系列共 12 集。</p>
@@ -126,55 +146,55 @@ footer a{color:var(--navy);font-weight:700}
       <div class="ep">場景篇　第 1 集</div>
       <h2>機場報到與入境</h2>
       <p class="song"><span class="en">Window or Aisle?</span><span class="zh">（靠窗還是走道？）</span></p>
-      <a class="btn" href="pdf/scene01.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/6CiKqykv-RU" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene01.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/6CiKqykv-RU" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 2 集</div>
       <h2>飯店入住與退房</h2>
       <p class="song"><span class="en">I Have a Reservation</span><span class="zh">（我有訂房）</span></p>
-      <a class="btn" href="pdf/scene02.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/YtWlo1R0ONQ" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene02.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/YtWlo1R0ONQ" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 3 集</div>
       <h2>叫車與搭計程車</h2>
       <p class="song"><span class="en">Take Me There</span><span class="zh">（帶我去那裡）</span></p>
-      <a class="btn" href="pdf/scene03.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/7pTEgeS65qg" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene03.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/7pTEgeS65qg" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 4 集</div>
       <h2>咖啡廳點餐</h2>
       <p class="song"><span class="en">Can I Get a Latte?</span><span class="zh">（我要一杯拿鐵）</span></p>
-      <a class="btn" href="pdf/scene04.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/6dIn6x-1Hpw" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene04.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/6dIn6x-1Hpw" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 5 集</div>
       <h2>約會邀約</h2>
       <p class="song"><span class="en">Are You Free Tonight?</span><span class="zh">（你今晚有空嗎？）</span></p>
-      <a class="btn" href="pdf/scene05.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/0Fff29lq_nY" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene05.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/0Fff29lq_nY" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 6 集</div>
       <h2>看演唱會與電影</h2>
       <p class="song"><span class="en">I Can't Wait</span><span class="zh">（我等不及了）</span></p>
-      <a class="btn" href="pdf/scene06.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/dEDmCEVAzpo" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene06.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/dEDmCEVAzpo" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 7 集</div>
       <h2>借東西與求助</h2>
       <p class="song"><span class="en">Could I Borrow a Pen?</span><span class="zh">（可以借我一支筆嗎？）</span></p>
-      <a class="btn" href="pdf/scene07.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/7_cfparDbPk" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene07.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/7_cfparDbPk" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 8 集</div>
       <h2>運動健身</h2>
       <p class="song"><span class="en">Let's Work Out</span><span class="zh">（我們一起健身吧）</span></p>
-      <a class="btn" href="pdf/scene08.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/KVhwhxI7HHc" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene08.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/KVhwhxI7HHc" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 9 集</div>
       <h2>租屋與看房</h2>
       <p class="song"><span class="en">How Much Is the Rent?</span><span class="zh">（房租一個月多少錢？）</span></p>
-      <a class="btn" href="pdf/scene09.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/CU7Zdb_oXH4" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/scene09.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/CU7Zdb_oXH4" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">場景篇　第 10 集</div>
@@ -205,49 +225,49 @@ footer a{color:var(--navy);font-weight:700}
       <div class="ep">新聞篇　第 1 集</div>
       <h2>黃仁勳道歉信英文精讀</h2>
       <p class="song"><span class="en">I Owe You an Apology</span><span class="zh">（我欠你一個道歉）</span></p>
-      <a class="btn" href="pdf/news01.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/xlhWNqtlqio" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/news01.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/xlhWNqtlqio" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">新聞篇　第 2 集</div>
       <h2>九合一選舉英文：投票說法與規定</h2>
       <p class="song"><span class="en">Cast a Ballot</span><span class="zh">（投下一票）</span></p>
-      <a class="btn" href="pdf/news02.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/uCCBYUlmezs" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/news02.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/uCCBYUlmezs" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">新聞篇　第 3 集</div>
       <h2>第 63 屆金馬獎：頒獎季英文說法</h2>
       <p class="song"><span class="en">And the Winner Is</span><span class="zh">（得獎的是……）</span></p>
-      <a class="btn" href="pdf/news03.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/6Af9PyAebPI" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/news03.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/6Af9PyAebPI" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">新聞篇　第 4 集</div>
       <h2>新北耶誕城開幕：點燈與展期的英文說法</h2>
       <p class="song"><span class="en">Light Up the Tree</span><span class="zh">（點亮聖誕樹）</span></p>
-      <a class="btn" href="pdf/news04.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/ltwmiIpWGeQ" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/news04.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/ltwmiIpWGeQ" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">新聞篇　第 5 集</div>
       <h2>年度代表字報導：選字與走紅的英文說法</h2>
       <p class="song"><span class="en">Word of the Year</span><span class="zh">（年度代表字）</span></p>
-      <a class="btn" href="pdf/news05.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/EXvUJsWMtgU" target="_blank" rel="noopener">看影片 ▶</a>
+      <div class="acts"><a class="btn" href="pdf/news05.pdf">下載講義 PDF →</a> <a class="btn2" href="https://youtu.be/EXvUJsWMtgU" target="_blank" rel="noopener">看影片 ▶</a></div>
     </article>
     <article class="card">
       <div class="ep">新聞篇　第 7 集</div>
       <h2>黃仁勳台大演講的五句英文</h2>
       <p class="song"><span class="en">Run, Don't Walk</span><span class="zh">（用跑的，別用走的）</span></p>
-      <a class="btn" href="pdf/news07.pdf">下載講義 PDF →</a>
+      <div class="acts"><a class="btn" href="pdf/news07.pdf">下載講義 PDF →</a></div>
     </article>
     <article class="card">
       <div class="ep">新聞篇　Shorts 講義</div>
       <h2>國會聽證現場：七句好用的英文句型</h2>
       <p class="song"><span class="en">Seven Sentence Patterns</span><span class="zh">（七個句型）</span></p>
-      <a class="btn" href="pdf/news-shorts01.pdf">下載講義 PDF →</a>
+      <div class="acts"><a class="btn" href="pdf/news-shorts01.pdf">下載講義 PDF →</a></div>
     </article>
     <article class="card">
       <div class="ep">新聞篇　Shorts 講義</div>
       <h2>台積電動土典禮現場：五句好用的英文句型</h2>
       <p class="song"><span class="en">Five Sentence Patterns</span><span class="zh">（五個句型）</span></p>
-      <a class="btn" href="pdf/news-shorts02.pdf">下載講義 PDF →</a>
+      <div class="acts"><a class="btn" href="pdf/news-shorts02.pdf">下載講義 PDF →</a></div>
     </article>
   </div>
   <h2 class="series">好歌篇英文（影片陸續上架）</h2>
@@ -257,13 +277,13 @@ footer a{color:var(--navy);font-weight:700}
       <div class="ep">好歌篇　第 1 集</div>
       <h2>一個人住用得到的五句英文</h2>
       <p class="song"><span class="en">I'm Home</span><span class="zh">（我回來了）</span></p>
-      <a class="btn" href="pdf/song01.pdf">下載講義 PDF →</a>
+      <div class="acts"><a class="btn" href="pdf/song01.pdf">下載講義 PDF →</a></div>
     </article>
     <article class="card">
       <div class="ep">好歌篇　第 3 集</div>
       <h2>告白用得到的五句英文</h2>
       <p class="song"><span class="en">Would You Go Out with Me?</span><span class="zh">（你願意跟我交往嗎？）</span></p>
-      <a class="btn" href="pdf/song03.pdf">下載講義 PDF →</a>
+      <div class="acts"><a class="btn" href="pdf/song03.pdf">下載講義 PDF →</a></div>
     </article>
   </div>
   <h2 class="series">看影集學英文（短影音講義）</h2>
@@ -273,7 +293,7 @@ footer a{color:var(--navy);font-weight:700}
       <div class="ep">短影音　講義</div>
       <h2>看影集學英文：六句馬上用得到</h2>
       <p class="song"><span class="en">Six Sentences for People Who Love Shows</span><span class="zh">（愛追劇的人用得到的六句）</span></p>
-      <a class="btn" href="pdf/shows-shorts01.pdf">下載講義 PDF →</a>
+      <div class="acts"><a class="btn" href="pdf/shows-shorts01.pdf">下載講義 PDF →</a></div>
     </article>
   </div>
   <p class="note">每份 PDF 為 A4，可直接列印。內容依各集所標示的截止日期整理，實際請以官方最新公布為準。</p>
